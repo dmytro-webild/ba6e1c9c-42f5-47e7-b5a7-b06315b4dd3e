@@ -18,7 +18,7 @@ export default function LandingPage() {
       borderRadius="soft"
       contentWidth="compact"
       sizing="largeSmallSizeLargeTitles"
-      background="aurora"
+      background="circleGradient"
       cardStyle="subtle-shadow"
       primaryButtonStyle="radial-glow"
       secondaryButtonStyle="glass"
@@ -45,24 +45,24 @@ export default function LandingPage() {
           description="Explore infinite wilderness, build shelters, craft weapons, and survive in a completely free online nature survival game. Chop trees, start campfires, fish in pristine waters, construct forts, and hunt with custom-built crossbows. Everything is possible in your outdoor adventure."
           tag="Free to Play"
           tagIcon={Leaf}
-          background={{ variant: "aurora" }}
+          background={{ variant: "sparkles-gradient" }}
           buttons={[
             { text: "Play Now", href: "https://wildcraft-game.example.com" },
             { text: "Watch Trailer", href: "https://youtube.com/wildcraft-trailer" },
           ]}
           mediaItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-breathtaking-wilderness-landscape-with-1772728275589-5233e3eb.png?_wi=1",              imageAlt: "Breathtaking forest landscape in WildCraft"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-breathtaking-wilderness-landscape-with-1772728275589-5233e3eb.png",              imageAlt: "Breathtaking forest landscape in WildCraft"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-side-view-game-interface-showing-a-cha-1772728276030-9c0472f1.png?_wi=1",              imageAlt: "Player chopping trees for resources"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-side-view-game-interface-showing-a-cha-1772728276030-9c0472f1.png",              imageAlt: "Player chopping trees for resources"},
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-cozy-campfire-scene-in-a-forest-cleari-1772728276403-f3393e6a.png",              imageAlt: "Glowing campfire in the wilderness"},
             {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-player-character-fishing-by-a-pristine-1772728276438-575a9263.png",              imageAlt: "Fishing at a pristine mountain lake"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-player-built-wooden-fort-or-cabin-in-a-1772728277150-a7fba8f9.png?_wi=1",              imageAlt: "Custom-built wooden fort in the forest"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-player-built-wooden-fort-or-cabin-in-a-1772728277150-a7fba8f9.png",              imageAlt: "Custom-built wooden fort in the forest"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png?_wi=1",              imageAlt: "Crafted crossbow with arrows in inventory"},
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png",              imageAlt: "Crafted crossbow with arrows in inventory"},
           ]}
         />
       </div>
@@ -77,23 +77,23 @@ export default function LandingPage() {
             {
               id: 1,
               title: "Harvest & Craft",              description: "Chop trees for wood, collect stones and resources, then craft essential tools and weapons. Everything you gather becomes building blocks for your survival empire.",              phoneOne: {
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-side-view-game-interface-showing-a-cha-1772728276030-9c0472f1.png?_wi=2"},
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-side-view-game-interface-showing-a-cha-1772728276030-9c0472f1.png"},
               phoneTwo: {
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png?_wi=2"},
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png"},
             },
             {
               id: 2,
               title: "Build & Customize",              description: "Design and construct elaborate forts, cabins, and bases using your harvested materials. Express your creativity with unlimited building possibilities.",              phoneOne: {
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-player-built-wooden-fort-or-cabin-in-a-1772728277150-a7fba8f9.png?_wi=2"},
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-player-built-wooden-fort-or-cabin-in-a-1772728277150-a7fba8f9.png"},
               phoneTwo: {
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-breathtaking-wilderness-landscape-with-1772728275589-5233e3eb.png?_wi=2"},
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-breathtaking-wilderness-landscape-with-1772728275589-5233e3eb.png"},
             },
             {
               id: 3,
               title: "Hunt & Survive",              description: "Craft advanced weapons like crossbows to hunt wildlife and creatures. Stay fed and protected in the unpredictable wilderness.",              phoneOne: {
                 imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-dramatic-game-scene-showing-a-player-f-1772728277120-2f8ad843.png"},
               phoneTwo: {
-                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png?_wi=3"},
+                imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AX8SFHdoBIfxOeckuVuSbkFw3z/a-detailed-inventory-screen-showing-a-cr-1772728276461-3985e33b.png"},
             },
           ]}
           showStepNumbers={true}
@@ -166,7 +166,7 @@ export default function LandingPage() {
             {
               id: "5",              title: "Can I create custom game modes?",              content: "Yes! WildCraft features robust custom game creation tools. Design survival challenges, set difficulty levels, modify resource availability, and share your modes with the community. Players can rate and download your creations."},
             {
-              id: "6",              title: "Is there a story or campaigns to play?",              content: "WildCraft offers optional story campaigns with unique survival objectives and narrative elements. However, you can also enjoy pure sandbox survival exploration without following any story. Choose your own adventure!"},
+              id: "6",              title: "Is there a story or campaigns to play?",              content: "WildCraft offers optional story campaigns with unique survival objectives and narrative elements. However, you can also enjoy pure sandbox survival exploration without following any story. Choose your own adventure!"}
           ]}
           textPosition="left"
           useInvertedBackground={false}
